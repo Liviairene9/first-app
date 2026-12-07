@@ -11,6 +11,7 @@ class HomePage extends StatelessWidget {
         padding: const EdgeInsets.all(16.0),
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
+          spacing: 40,
           children: [
             ClipRRect(
               borderRadius: BorderRadius.circular(12),
@@ -21,7 +22,6 @@ class HomePage extends StatelessWidget {
                 fit: BoxFit.cover,
               ),
             ),
-            const SizedBox(height: 40),
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.center,
